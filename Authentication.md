@@ -29,7 +29,7 @@ POST /api/authenticate.php
 ### Request Body
 ```json
 {
-    "username": "exampleUser",
+    "email": "exampleUser",
     "password": "examplePassword"
 }
 ```
@@ -45,7 +45,7 @@ POST /api/authenticate.php
 ### Sample Error Response
 ```json
 {
-    "success": false,
+ 
     "error": "Invalid username or password"
 }
 ```
