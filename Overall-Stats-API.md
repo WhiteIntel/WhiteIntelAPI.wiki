@@ -55,6 +55,8 @@ POST /api/get_overall_stats.php
 
 ```
 
+## Code Examples
+
 ### Curl Example
 
 ```bash
