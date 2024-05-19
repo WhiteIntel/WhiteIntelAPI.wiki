@@ -1,10 +1,16 @@
 # Authentication API
 
 ## Description
-The Authentication API allows users to obtain an API key by sending a POST request with their credentials. This API key is required for accessing other protected endpoints in the system.
+The Authentication API allows users to obtain an API key by sending a POST request with their credentials. This API key is required for accessing other protected endpoints in the system. If you do not already have an account, you need to register via [WhiteIntel Register Page](https://whiteintel.io/register)
 
 ## Endpoint
 `POST /api/authenticate`
+
+## Required Headers
+
+| Name          | Description                  |
+|---------------|------------------------------|
+| Content-Type  | Must be set to `application/json` |
 
 ## Parameters
 
@@ -46,10 +52,34 @@ POST /api/authenticate
 
 ### Example using Curl
 ```bash
-curl -X POST https://yourdomain.com/api/authenticate \
+curl -X POST https://whiteintel.io/api/authenticate \
      -H "Content-Type: application/json" \
      -d '{
            "username": "exampleUser",
            "password": "examplePassword"
          }'
 ```
+### Example using Python
+
+```python
+
+import requests
+
+url = "https://whiteintel.io/api/authenticate"
+payload = {
+    "username": "exampleUser",
+    "password": "examplePassword"
+}
+headers = {
+    "Content-Type": "application/json"
+}
+
+response = requests.post(url, json=payload, headers=headers)
+
+if response.status_code == 200:
+    print("Response:", response.json())
+else:
+    print("Failed to authenticate:", response.status_code, response.text)
+
+```
+
