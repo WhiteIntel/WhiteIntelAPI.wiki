@@ -50,6 +50,8 @@ POST /api/authenticate
 }
 ```
 
+## Code Examples
+
 ### Example using Curl
 ```bash
 curl -X POST https://whiteintel.io/api/authenticate \
