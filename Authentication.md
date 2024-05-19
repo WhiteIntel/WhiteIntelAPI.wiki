@@ -16,14 +16,14 @@ The Authentication API allows users to obtain an API key by sending a POST reque
 
 | Name        | Type   | Required | Description                             |
 |-------------|--------|----------|-----------------------------------------|
-| username    | string | Yes      | The username of the user                |
+| email   | string | Yes      | The username of the user                |
 | password    | string | Yes      | The password of the user                |
 
 ## Sample Request
 
 ### Request URL
 
-POST /api/authenticate
+POST /api/authenticate.php
 
 
 ### Request Body
@@ -54,10 +54,10 @@ POST /api/authenticate
 
 ### Example using Curl
 ```bash
-curl -X POST https://whiteintel.io/api/authenticate \
+curl -X POST https://whiteintel.io/api/authenticate.php \
      -H "Content-Type: application/json" \
      -d '{
-           "username": "exampleUser",
+           "email": "exampleUser",
            "password": "examplePassword"
          }'
 ```
@@ -67,9 +67,9 @@ curl -X POST https://whiteintel.io/api/authenticate \
 
 import requests
 
-url = "https://whiteintel.io/api/authenticate"
+url = "https://whiteintel.io/api/authenticate.php"
 payload = {
-    "username": "exampleUser",
+    "email": "exampleUser",
     "password": "examplePassword"
 }
 headers = {
