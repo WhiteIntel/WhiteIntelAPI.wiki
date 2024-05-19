@@ -40,7 +40,7 @@ POST /api/api/get_corporate_email_leaks.php
 ### Example Success Response
 
 ```json
-{"total_leaks":2,"remaining_daily_api_calls":176,"data":[{"url":"https:\/\/example.com\/login","username":"nonexists@gmail.com","password":"*****","log_date":"2024-05-16"}]}
+{"total_leaks":2,"remaining_daily_api_calls":176,"data":[{"url":"https:\/\/outlook.microsoftonline.com\/","username":"nonexists@example.com","password":"*****","log_date":"2024-05-16"}]}
 ```
 
 ### Example Error Response
