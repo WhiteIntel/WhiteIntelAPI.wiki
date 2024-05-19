@@ -3,6 +3,11 @@
 ## Description
 The Authentication API allows users to obtain an API key by sending a POST request with their credentials. This API key is required for accessing other protected endpoints in the system. If you do not already have an account, you need to register via [WhiteIntel Register Page](https://whiteintel.io/register)
 
+## Important Note
+
+Please be aware that you will not be able to view your API key after it has been generated. It is recommended to store the key in a secure vault. Alternatively, you can create a new API key at any time. Please note that generating a new key will invalidate and remove any previously created keys.
+
+
 ## Endpoint
 `POST /api/authenticate.php`
 
