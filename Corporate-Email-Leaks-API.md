@@ -71,7 +71,7 @@ Example with Python
 
 import requests
 
-url = "https://whiteintel.io/api//api/get_corporate_email_leaks.php"
+url = "https://whiteintel.io/api/get_corporate_email_leaks.php"
 payload = {
     "apikey": "yourapikey",
     "query": "example.com",
