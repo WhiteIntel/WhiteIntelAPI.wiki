@@ -8,8 +8,8 @@ Welcome to the WhiteIntel API documentation! This API provides access to data on
 
 The WhiteIntel API is currently available only for enterprise-level subscriptions. Before using the API, please ensure that you meet the following requirements:
 
-- **Daily Limit**: You are limited to 200 API calls per day.
-- **Rate Limit**: You must wait at least 5 seconds between each API call.
+- **Daily Limit**: You are limited to 500 API calls per day.
+- **Rate Limit**: You must wait at least 2 seconds between each API call.
 - **Password Information**: To access password information, you need to verify your target domain via the regular web UI.
 
 ## Getting Started
