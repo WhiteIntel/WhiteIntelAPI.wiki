@@ -79,7 +79,7 @@ curl -X POST https://whiteintel.io/api/get_overall_stats.php\
 ```python
 import requests
 
-url = "https://whiteintel.io/api/overallstats"
+url = "https://whiteintel.io/api/get_overall_stats.php"
 payload = {
     "query": "example.com",
     "apikey": "your_api_key_here",
