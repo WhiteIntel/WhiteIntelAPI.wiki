@@ -54,7 +54,7 @@ POST /api/api/get_corporate_email_leaks.php
 Example with Curl
 
 ```bash
-curl -X POST https://whiteintel.io/api//api/get_corporate_email_leaks.php \
+curl -X POST https://whiteintel.io/api/get_corporate_email_leaks.php \
      -H "Content-Type: application/json" \
      -d '{
            "apikey": "yourapikey",
