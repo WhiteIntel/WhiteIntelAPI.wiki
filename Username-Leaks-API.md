@@ -1,4 +1,4 @@
-# Corporate Email Leaks API
+# Username Leaks API
 
 ## Description
 The Username Leaks API allows users to retrieve leaks associated with a specific username (e.g., abc@gmail.com, admin). The request must include the query parameter and apikey. Other parameters are optional and can be used to include system information of compromised devices or to specify a custom date range.
