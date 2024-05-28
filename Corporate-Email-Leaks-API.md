@@ -88,7 +88,7 @@ response = requests.post(url, json=payload, headers=headers)
 if response.status_code == 200:
     print("Response:", response.json())
 else:
-    print("Failed to retrieve customer leaks:", response.status_code, response.text)
+    print("Failed to retrieve corporate email leaks:", response.status_code, response.text)
 
 ```
 
