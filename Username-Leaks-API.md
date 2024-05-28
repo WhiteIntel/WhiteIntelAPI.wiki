@@ -1,7 +1,7 @@
 # Username Leaks API
 
 ## Description
-The Username Leaks API allows users to retrieve leaks associated with a specific username (e.g., abc@gmail.com, admin). The request must include the query parameter and apikey. Other parameters are optional and can be used to include system information of compromised devices or to specify a custom date range.
+The Username Leaks API allows users to retrieve leaks associated with a specific username (e.g., abc@gmail.com). The request must include the query parameter and apikey. Other parameters are optional and can be used to include system information of compromised devices or to specify a custom date range.
 
 ## Endpoint
 `POST /api/get_username_leaks.php`
@@ -16,7 +16,7 @@ The Username Leaks API allows users to retrieve leaks associated with a specific
 
 | Name                | Type   | Required | Default                 | Description                                                                       |
 |---------------------|--------|----------|-------------------------|-----------------------------------------------------------------------------------|
-| query               | string | Yes      | N/A                     | The query to search for leaks (e.g., test@example.com)  
+| query               | string | Yes      | N/A                     | The query to search for leaks (e.g., test@example.com) Must be in email format.
 | apikey              | string | Yes      | N/A                     | Your API key.                           |
 | include_system_info | int    | No       | 0                       | Include system information of compromised devices (0 or 1)                        |
 | start_date          | string | No       | 1 week before current date | The start date for retrieving leaks in `YYYY-MM-DD` format                        |
