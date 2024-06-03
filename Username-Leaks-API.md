@@ -32,8 +32,7 @@ POST /api/get_username_leaks.php
 {
     "query": "sampleuser@test.com",
     "include_system_info": 0,
-    "start_date": "2024-01-01",
-    "end_date": "2024-05-08"
+    "start_date": "2024-01-01"
 }
 ```
 
