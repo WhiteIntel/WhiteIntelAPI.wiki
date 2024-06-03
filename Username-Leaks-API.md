@@ -30,9 +30,9 @@ POST /api/get_username_leaks.php
 
 ```json
 {
-    "query": "nonexists@example.com",
+    "query": "sampleuser@test.com",
     "include_system_info": 0,
-    "start_date": "2024-05-01",
+    "start_date": "2024-01-01",
     "end_date": "2024-05-08"
 }
 ```
@@ -40,7 +40,7 @@ POST /api/get_username_leaks.php
 ### Example Success Response
 
 ```json
-{"total_leaks":2,"remaining_daily_api_calls":176,"data":[{"url":"https:\/\/outlook.microsoftonline.com\/","username":"nonexists@example.com","password":"123*****","log_date":"2024-05-16"}]}
+{"total_leaks":2,"remaining_daily_api_calls":176,"data":[{"url":"https:\/\/outlook.microsoftonline.com\/","username":"sampleuser@test.com","password":"123*****","log_date":"2024-05-16"}]}
 ```
 
 ### Example Error Response
@@ -58,7 +58,7 @@ curl -X POST https://whiteintel.io/api/get_username_leaks.php \
      -H "Content-Type: application/json" \
      -d '{
            "apikey": "yourapikey",
-           "query": "test@example.com",
+           "query": "sampleuser@test.com",
            "include_system_info": 0,
            "start_date": "2023-12-30"
          }'
@@ -73,7 +73,7 @@ import requests
 url = "https://whiteintel.io/api/get_username_leaks.php"
 payload = {
     "apikey": "yourapikey",
-    "query": "nonexists@example.com",
+    "query": "sampleuser@test.com",
     "include_system_info": 0,
     "start_date": "2023-05-01"
 }
